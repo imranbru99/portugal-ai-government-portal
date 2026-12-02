@@ -1,0 +1,419 @@
+{
+  "name": "Portugal",
+  "slug": "portugal",
+  "iso2": "PT",
+  "accent": "#006600",
+  "capital": "Lisbon",
+  "officialName": "Portuguese Republic",
+  "tagline": "Lisbon desks for the Montenegro government and President Seguro",
+  "population": "About 10.4 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Portuguese"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Names Prime Minister Luís Montenegro and President António José Seguro",
+    "Uses SNS, Segurança Social and the Autoridade Tributária",
+    "Routes by district and municipality, from Lisbon and Porto to Faro and Funchal"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "internal-admin",
+    "social-security",
+    "infrastructure"
+  ],
+  "nationalFocus": "SNS, Segurança Social and the Tax Authority, routed by district and municipality.",
+  "geo": {
+    "levels": [
+      "District",
+      "Municipality",
+      "Parish"
+    ],
+    "regions": [
+      {
+        "name": "Lisboa",
+        "districts": [
+          {
+            "name": "Lisboa",
+            "areas": [
+              "Santa Maria Maior",
+              "Arroios"
+            ]
+          },
+          {
+            "name": "Sintra",
+            "areas": [
+              "Queluz",
+              "Agualva"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Porto",
+        "districts": [
+          {
+            "name": "Porto",
+            "areas": [
+              "Cedofeita",
+              "Bonfim"
+            ]
+          },
+          {
+            "name": "Gaia",
+            "areas": [
+              "Madalena",
+              "Canidelo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Faro",
+        "districts": [
+          {
+            "name": "Faro",
+            "areas": [
+              "Sé",
+              "São Pedro"
+            ]
+          },
+          {
+            "name": "Loulé",
+            "areas": [
+              "Quarteira",
+              "Almancil"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Madeira",
+        "districts": [
+          {
+            "name": "Funchal",
+            "areas": [
+              "Sé",
+              "São Martinho"
+            ]
+          },
+          {
+            "name": "Câmara de Lobos",
+            "areas": [
+              "Câmara de Lobos",
+              "Estreito"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Semi-presidential republic. The Prime Minister leads the Government. The President promulgates laws and appoints the prime minister in light of the parliamentary result.",
+  "executive": "President António José Seguro is head of state. Luís Montenegro is Prime Minister, leading the XXV Constitutional Government. Checked 2 December 2026.",
+  "repoDescription": "Portugal citizen desk for Prime Minister Luís Montenegro's XXV Government, including the SNS, Segurança Social, and the Autoridade Tributária e Aduaneira.",
+  "sources": [
+    "https://www.portugal.gov.pt/",
+    "https://en.wikipedia.org/wiki/XXV_Constitutional_Government_of_Portugal"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry steers the Serviço Nacional de Saúde, the public system residents use for a family doctor and hospital care.",
+      "services": [
+        {
+          "name": "SNS user-number check",
+          "description": "Check the SNS user number and the assigned family doctor."
+        },
+        {
+          "name": "Family-doctor change",
+          "description": "Ask to change family doctor after a move."
+        },
+        {
+          "name": "Hospital referral status",
+          "description": "Ask a hospital whether a family-doctor referral has arrived."
+        }
+      ],
+      "commonIssues": [
+        "Number still tied to an old municipality",
+        "Change refused because the address on the card is old",
+        "Referral missing the doctor's reference"
+      ],
+      "documentTips": [
+        "The citizen card is required.",
+        "Update the address first."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check an SNS user number",
+          "steps": [
+            {
+              "title": "Quote the citizen-card number",
+              "body": "A name search is not how SNS opens the record."
+            },
+            {
+              "title": "Update the address",
+              "body": "The doctor list follows the registered municipality."
+            },
+            {
+              "title": "Quote the reference",
+              "body": "The hospital will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Science and Innovation",
+      "icon": "GraduationCap",
+      "description": "The education ministry of the XXV Government covers schools, science and innovation, including public-school placement.",
+      "services": [
+        {
+          "name": "Public-school placement",
+          "description": "Ask the school cluster for a place in the municipality of residence."
+        },
+        {
+          "name": "Certificate verification",
+          "description": "Ask for verification of a school certificate."
+        },
+        {
+          "name": "Science-grant status",
+          "description": "Check a science or innovation grant file already lodged."
+        }
+      ],
+      "commonIssues": [
+        "School says the parish is outside the area",
+        "Certificate name differs from the citizen card",
+        "Status request missing the file number"
+      ],
+      "documentTips": [
+        "The citizen card and proof of address are required.",
+        "Quote the school and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a public-school place",
+          "steps": [
+            {
+              "title": "Name the parish",
+              "body": "Arroios and Bonfim are different clusters."
+            },
+            {
+              "title": "Match the citizen card",
+              "body": "A later name change needs the civil document."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "The ministry will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Receipt",
+      "description": "The finance ministry steers the Tax and Customs Authority for the tax number and filings.",
+      "services": [
+        {
+          "name": "NIF question",
+          "description": "Ask the Tax Authority about a número de identificação fiscal."
+        },
+        {
+          "name": "Tax-clearance request",
+          "description": "Request a clearance a public body has asked for."
+        },
+        {
+          "name": "Payment copy",
+          "description": "Ask for a copy of a tax payment already made."
+        }
+      ],
+      "commonIssues": [
+        "NIF refused because the name does not match the citizen card",
+        "Clearance older than the body's window",
+        "Copy requested without the reference"
+      ],
+      "documentTips": [
+        "The card and the name must agree.",
+        "Quote the NIF and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a NIF",
+          "steps": [
+            {
+              "title": "Match the citizen card",
+              "body": "A trading name is not the taxpayer."
+            },
+            {
+              "title": "Quote the NIF",
+              "body": "A company name can match more than one taxpayer."
+            },
+            {
+              "title": "Give the reference",
+              "body": "A month alone can match many payments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-admin",
+      "name": "Ministry of Internal Administration",
+      "icon": "Shield",
+      "description": "The internal-administration ministry covers the citizen card framework, civil identification and the public-security papers that are not the tax file.",
+      "services": [
+        {
+          "name": "Citizen-card renewal",
+          "description": "Renew a cartão de cidadão at a desk that handles your district."
+        },
+        {
+          "name": "Address change",
+          "description": "Update the address on the identification record."
+        },
+        {
+          "name": "Criminal-record certificate",
+          "description": "Request a criminal-record certificate for a stated purpose."
+        }
+      ],
+      "commonIssues": [
+        "Photo or fingerprint step incomplete",
+        "School and SNS still use the old parish",
+        "Purpose does not match the letter that asked for it"
+      ],
+      "documentTips": [
+        "Book the desk the service names.",
+        "File the change before those requests."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a citizen card",
+          "steps": [
+            {
+              "title": "Book the desk",
+              "body": "Lisbon will not finish a Porto capture by phone."
+            },
+            {
+              "title": "File the change",
+              "body": "Other services copy this address."
+            },
+            {
+              "title": "Match the purpose",
+              "body": "A certificate for one use is not reused for another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-security",
+      "name": "Ministry of Labour, Solidarity and Social Security",
+      "icon": "HandHeart",
+      "description": "This ministry steers Segurança Social for contributions, family benefits and pension starts.",
+      "services": [
+        {
+          "name": "Contribution question",
+          "description": "Ask Segurança Social why a contribution is missing."
+        },
+        {
+          "name": "Family-benefit application",
+          "description": "Apply for a family benefit through Segurança Social for the children in the household."
+        },
+        {
+          "name": "Pension-start enquiry",
+          "description": "Ask when a pension file can be opened."
+        }
+      ],
+      "commonIssues": [
+        "Contribution posted to a previous employer",
+        "Application missing the children's document numbers",
+        "File missing documented contribution months"
+      ],
+      "documentTips": [
+        "Quote the employer and the month.",
+        "Each child needs a civil identification number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a social-security contribution",
+          "steps": [
+            {
+              "title": "Quote the month",
+              "body": "The service will not review a whole career in one visit."
+            },
+            {
+              "title": "List the children",
+              "body": "The office will not guess the household."
+            },
+            {
+              "title": "Bring the work papers",
+              "body": "The service cannot invent missing months."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministry of Infrastructure and Housing",
+      "icon": "Home",
+      "description": "The infrastructure and housing ministry covers public works, housing support and the building papers that are not the municipality's alone.",
+      "services": [
+        {
+          "name": "Housing-support status",
+          "description": "Ask about a housing-support file already lodged."
+        },
+        {
+          "name": "Public-works enquiry",
+          "description": "Ask which project covers a state road between two towns."
+        },
+        {
+          "name": "Licence-record question",
+          "description": "Ask how a driving-licence record is checked before a renewal at the counter that issues it."
+        }
+      ],
+      "commonIssues": [
+        "Status request missing the file number",
+        "Local name does not match the project",
+        "Record still shows an old address"
+      ],
+      "documentTips": [
+        "Quote the acknowledgement and the municipality.",
+        "Give the two towns."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a housing-support file",
+          "steps": [
+            {
+              "title": "Quote the file number",
+              "body": "A parish name can match more than one file."
+            },
+            {
+              "title": "Give both towns",
+              "body": "A parish nickname is not the project."
+            },
+            {
+              "title": "Update the address",
+              "body": "The licence follows the identification record."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
